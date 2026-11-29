@@ -24,5 +24,6 @@
 
   imports = [
     ./plugins.nix
+    ./settings.nix
   ];
 }

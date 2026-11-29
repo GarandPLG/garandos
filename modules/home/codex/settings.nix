@@ -1,0 +1,9 @@
+_: {
+  programs.codex.settings = {
+    features.multi_agent = true;
+    agents = {
+      max_threads = 3;
+      max_depth = 1;
+    };
+  };
+}

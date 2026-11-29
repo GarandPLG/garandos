@@ -11,7 +11,7 @@
     deputy
     tailwindcss-language-server
     typescript-language-server
-    omnisharp-roslyn
+    roslyn-ls
     codex-acp
   ];
 }

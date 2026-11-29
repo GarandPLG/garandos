@@ -96,7 +96,7 @@ _: {
     CSharp = {
       format_on_save = "on";
       tab_size = 2;
-      language_servers = ["!csharp-ls" "!roslyn" "omnisharp"];
+      language_servers = ["!csharp-ls" "roslyn" "!omnisharp"];
     };
   };
 }

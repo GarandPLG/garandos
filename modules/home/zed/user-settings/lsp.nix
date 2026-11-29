@@ -153,9 +153,13 @@
         };
       };
     };
-    omnisharp.binary = {
-      path = lib.getExe pkgs.omnisharp-roslyn;
-      arguments = ["-lsp"];
+    roslyn.binary = {
+      path = lib.getExe pkgs.roslyn-ls;
+      arguments = ["--stdio" "--autoLoadProjects"];
     };
+    # omnisharp.binary = {
+    #   path = lib.getExe pkgs.omnisharp-roslyn;
+    #   arguments = ["-lsp"];
+    # };
   };
 }
