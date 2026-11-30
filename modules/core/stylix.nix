@@ -6,6 +6,7 @@
   # Styling Options
   stylix = {
     enable = true;
+    enableReleaseChecks = false;
     image = ../../wallpapers/${stylixImage};
     polarity = "dark";
     opacity.terminal = 1.0;
