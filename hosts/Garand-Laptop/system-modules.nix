@@ -32,6 +32,7 @@ _: {
   gamemode.enable = true; # GameMode: optimizes system performance for gaming
   gamescope.enable = false; # Gamescope: micro‑compositor for games
   steam.enable = true; # Steam: platform for buying and playing games
+  vice.enable = false; # Vice: Instant-replay game clipping for Linux
 
   /*
   Media & Graphics

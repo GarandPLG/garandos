@@ -24,11 +24,13 @@
     ./thunar.nix
     ./user.nix
     ./ventoy.nix
+    ./vice.nix
     ./virtualbox.nix
     ./virualization.nix
     ./xdg.nix
     ./xserver.nix
     ./zram.nix
     inputs.stylix.nixosModules.stylix
+    inputs.vice.nixosModules.default
   ];
 }

@@ -50,6 +50,11 @@
 
     nix-flatpak.url = "github:gmodena/nix-flatpak?ref=latest";
 
+    vice = {
+      url = "github:splitshotz/Vice";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     garandos-tui = {
       url = "git+https://gitea.garandplg.com/GarandPLG/garandos-tui?ref=main";
       inputs.nixpkgs.follows = "nixpkgs";

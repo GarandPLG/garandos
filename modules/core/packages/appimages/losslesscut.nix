@@ -4,8 +4,8 @@
   fetchurl,
 }: let
   pname = "losslesscut";
-  version = "3.70.2";
-  hash = "sha256-6eoAyc9s3aENudnNE/ycoQ1hzcBGpg9e40DbZkMWSko=";
+  version = "3.70.3";
+  hash = "sha256-0dbOgkcTKiWJKsw+MY30NKWedrAz4nlYPjbPT07aMlg=";
 
   src = fetchurl {
     url = "https://github.com/mifi/lossless-cut/releases/download/v${version}/LosslessCut-linux-x86_64.AppImage";

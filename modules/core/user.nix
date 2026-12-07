@@ -71,6 +71,7 @@
         "video"
         "lpadmin"
         "dialout"
+        "input" # global keybinds
       ];
       shell = with pkgs; (
         if shell == "fish"

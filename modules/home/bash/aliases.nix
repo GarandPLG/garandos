@@ -11,11 +11,11 @@
     upd-pkgs = "sudo nix flake update --flake /home/${username}/garandos nixpkgs";
     upd-pkgs-gh = "nix flake update --option access-tokens \"github.com=$(gh auth token)\" --flake /home/${username}/garandos nixpkgs";
     upd-undo = "git -C /home/${username}/garandos restore /home/${username}/garandos/flake.lock";
-    upg = "nh os switch -H ${host} -d always";
-    upg-upd = "nh os switch -H ${host} --update -d always";
-    upg-bt = "nh os boot -H ${host} -d always";
-    upg-ts = "nh os test -H ${host} -d always";
-    upg-bd = "nh os build -H ${host} -d always";
+    upg = "nh os switch -H ${host} -d full";
+    upg-upd = "nh os switch -H ${host} --update -d full";
+    upg-bt = "nh os boot -H ${host} -d full";
+    upg-ts = "nh os test -H ${host} -d full";
+    upg-bd = "nh os build -H ${host} -d full";
     tui = "garandos-tui";
     ncg = "nh clean all --optimise";
 

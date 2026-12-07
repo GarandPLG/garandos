@@ -357,6 +357,13 @@
     }
     {
       _args = [
+        "SUPER + ALT + V"
+        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"vice-app\")")
+        {description = "Vice clips";}
+      ];
+    }
+    {
+      _args = [
         "SUPER + ALT + W"
         (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle wallpaper\")")
         {description = "Toggle wallpaper";}
