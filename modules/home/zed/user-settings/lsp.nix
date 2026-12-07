@@ -51,7 +51,10 @@
     };
     tailwindcss-language-server = {
       settings = {
-        includeLanguages.vue = "html";
+        includeLanguages = {
+          vue = "html";
+          astro = "html";
+        };
         classFunctions = ["cva" "cx" "cn"];
       };
       experimental.classRegex = [

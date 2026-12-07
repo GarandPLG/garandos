@@ -43,7 +43,7 @@ _: {
       tab_size = 2;
     };
     Astro = {
-      language_servers = ["typescript-language-server" "!vtsls"];
+      language_servers = ["astro-language-server" "!typescript-language-server" "!vtsls"];
       formatter.language_server.name = "biome";
       code_actions_on_format = {
         "source.fixAll.biome" = true;
