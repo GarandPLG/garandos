@@ -27,16 +27,23 @@
     ttySolitaire = tty-solitaire;
     gimp = gimp;
     eyeOfGnome = eog;
-    kdenlive =
-      kdePackages.kdenlive.overrideAttrs
-      (old: {
-        postInstall =
-          (old.postInstall or "")
-          + ''
-            wrapProgram $out/bin/kdenlive \
-              --set QT_SCALE_FACTOR 0.8
-          '';
-      });
+    kdenlive = pkgs.kdePackages.kdenlive.overrideAttrs (old: {
+      qtWrapperArgs =
+        (old.qtWrapperArgs or [])
+        ++ [
+          "--prefix"
+          "PATH"
+          ":"
+          "${pkgs.python313}/bin"
+          "--prefix"
+          "LD_LIBRARY_PATH"
+          ":"
+          "${pkgs.stdenv.cc.cc.lib}/lib:${pkgs.zlib}/lib:/run/opengl-driver/lib"
+          "--set"
+          "TRITON_LIBCUDA_PATH"
+          "/run/opengl-driver/lib"
+        ];
+    });
     plex = [
       (
         plex-desktop.override {
