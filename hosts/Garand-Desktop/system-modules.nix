@@ -37,7 +37,7 @@ _: {
   /*
   Media & Graphics
   */
-  affinity.enable = false; # Affinity: professional graphics suite
+  affinity.enable = true; # Affinity: professional graphics suite
 
   /*
   Utilities / Misc
