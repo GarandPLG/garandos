@@ -4,8 +4,8 @@
   fetchurl,
 }: let
   pname = "helium";
-  version = "0.23.0.1";
-  hash = "sha256-iN1Qp0APc08GmTix7fjSKyAEBRQDQAN3amsAVf+voRI=";
+  version = "0.23.3.1";
+  hash = "sha256-2Xxfcx017x7F1S7w1cErx8FFkMgvWcKZdZG8EKZOt7Q=";
 
   src = fetchurl {
     url = "https://github.com/imputnet/helium-linux/releases/download/${version}/helium-${version}-x86_64.AppImage";
