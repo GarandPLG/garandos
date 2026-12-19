@@ -13,20 +13,20 @@
         {description = "Flashcard learning application";}
       ];
     }
-    {
-      _args = [
-        "SUPER + B"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle launcher \\\"/bw \\\"\")")
-        {description = "Password manager";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + C"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"chromium\")")
-        {description = "Ungoogled Chromium";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + B"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle launcher \\\"/bw \\\"\")")
+    #     {description = "Password manager";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + C"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"chromium\")")
+    #     {description = "Ungoogled Chromium";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + D"
@@ -48,13 +48,13 @@
         {description = "Lock the screen";}
       ];
     }
-    {
-      _args = [
-        "SUPER + G"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"affinity-v3\")")
-        {description = "Graphics editor";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + G"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"affinity-v3\")")
+    #     {description = "Graphics editor";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + H"
@@ -62,20 +62,20 @@
         {description = "Helium web browser";}
       ];
     }
-    {
-      _args = [
-        "SUPER + I"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"iotas\")")
-        {description = "Note-taking app";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + J"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"Jan\")")
-        {description = "Local AI chat interface";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + I"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"iotas\")")
+    #     {description = "Note-taking app";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + J"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"Jan\")")
+    #     {description = "Local AI chat interface";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + K"
@@ -83,13 +83,13 @@
         {description = "Scientific calculator";}
       ];
     }
-    {
-      _args = [
-        "SUPER + L"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"logseq\")")
-        {description = "Knowledge management tool";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + L"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"logseq\")")
+    #     {description = "Knowledge management tool";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + M"
@@ -111,20 +111,20 @@
         {description = "Office suite";}
       ];
     }
-    {
-      _args = [
-        "SUPER + P"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"plex-desktop\")")
-        {description = "Plex media player";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + R"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg plugin noctalia/screen_recorder:service all replay-save\")")
-        {description = "Save Replay";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + P"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"plex-desktop\")")
+    #     {description = "Plex media player";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + R"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg plugin noctalia/screen_recorder:service all replay-save\")")
+    #     {description = "Save Replay";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + Return"
@@ -139,27 +139,27 @@
         {description = "Steam Game launcher";}
       ];
     }
-    {
-      _args = [
-        "SUPER + T"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"thunar\")")
-        {description = "File manager";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + V"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"codium\")")
-        {description = "VS Codium";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + W"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"librewolf\")")
-        {description = "Main Web browser (Librewolf)";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + T"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"thunar\")")
+    #     {description = "File manager";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + V"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"codium\")")
+    #     {description = "VS Codium";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + W"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"librewolf\")")
+    #     {description = "Main Web browser (Librewolf)";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + Z"
@@ -170,20 +170,20 @@
   ];
 
   shiftBinds = [
-    {
-      _args = [
-        "SUPER + SHIFT + C"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"dex ${desktopEntriesPath}/claude.desktop\")")
-        {description = "Claude AI chat";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + SHIFT + E"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"evolution\")")
-        {description = "Personal information management application";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + SHIFT + C"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"dex ${desktopEntriesPath}/claude.desktop\")")
+    #     {description = "Claude AI chat";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + SHIFT + E"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"evolution\")")
+    #     {description = "Personal information management application";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + SHIFT + Escape"
@@ -212,13 +212,13 @@
         {description = "Toggle keybind cheatsheet";}
       ];
     }
-    {
-      _args = [
-        "SUPER + SHIFT + M"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"plexamp\")")
-        {description = "Music player for Plex";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + SHIFT + M"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"plexamp\")")
+    #     {description = "Music player for Plex";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + SHIFT + N"
@@ -240,13 +240,13 @@
         {description = "Toggle volume control panel";}
       ];
     }
-    {
-      _args = [
-        "SUPER + SHIFT + R"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg config-reload\")")
-        {description = "Restart Noctalia shell";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + SHIFT + R"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg config-reload\")")
+    #     {description = "Restart Noctalia shell";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + SHIFT + Return"
@@ -278,20 +278,20 @@
   ];
 
   altBinds = [
-    {
-      _args = [
-        "SUPER + ALT + C"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle control-center [tab]\")")
-        {description = "Toggle control center";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + ALT + F"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"finamp\")")
-        {description = "Jellyfin music client";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + ALT + C"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle control-center [tab]\")")
+    #     {description = "Toggle control center";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + ALT + F"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"finamp\")")
+    #     {description = "Jellyfin music client";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + ALT + G"
@@ -313,41 +313,41 @@
         {description = "Mastodon social network client";}
       ];
     }
-    {
-      _args = [
-        "SUPER + ALT + N"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle avivbintangaringga/nix-monitor:panel\")")
-        {description = "Open nix-monitor";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + ALT + O"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"obsidian\")")
-        {description = "Notes app";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + ALT + P"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg settings-open\")")
-        {description = "Open settings panel";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + ALT + R"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg plugin noctalia/screen_recorder:service all replay-toggle\")")
-        {description = "Toggle Replay";}
-      ];
-    }
-    {
-      _args = [
-        "SUPER + ALT + S"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"slack\")")
-        {description = "Slack team communication tool";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + ALT + N"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle avivbintangaringga/nix-monitor:panel\")")
+    #     {description = "Open nix-monitor";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + ALT + O"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"obsidian\")")
+    #     {description = "Notes app";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + ALT + P"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg settings-open\")")
+    #     {description = "Open settings panel";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + ALT + R"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg plugin noctalia/screen_recorder:service all replay-toggle\")")
+    #     {description = "Toggle Replay";}
+    #   ];
+    # }
+    # {
+    #   _args = [
+    #     "SUPER + ALT + S"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"slack\")")
+    #     {description = "Slack team communication tool";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + ALT + T"
@@ -362,13 +362,13 @@
         {description = "Vice clips";}
       ];
     }
-    {
-      _args = [
-        "SUPER + ALT + W"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle wallpaper\")")
-        {description = "Toggle wallpaper";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + ALT + W"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle wallpaper\")")
+    #     {description = "Toggle wallpaper";}
+    #   ];
+    # }
   ];
 
   controlBinds = [
@@ -379,13 +379,13 @@
         {description = "Cycle through power profiles";}
       ];
     }
-    {
-      _args = [
-        "SUPER + CONTROL + F"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle nightwatch75/file-search:panel\")")
-        {description = "File search";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + CONTROL + F"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg panel-toggle nightwatch75/file-search:panel\")")
+    #     {description = "File search";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + CONTROL + G"
@@ -414,13 +414,13 @@
         {description = "My own AI chat interface";}
       ];
     }
-    {
-      _args = [
-        "SUPER + CONTROL + R"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg plugin noctalia/screen_recorder:service all toggle\")")
-        {description = "Toogle screen recording";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + CONTROL + R"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"noctalia msg plugin noctalia/screen_recorder:service all toggle\")")
+    #     {description = "Toogle screen recording";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + CONTROL + S"
@@ -428,13 +428,13 @@
         {description = "Signal encrypted messaging";}
       ];
     }
-    {
-      _args = [
-        "SUPER + CONTROL + T"
-        (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"tsukimi\")")
-        {description = "A simple Emby/Jellyfin Client";}
-      ];
-    }
+    # {
+    #   _args = [
+    #     "SUPER + CONTROL + T"
+    #     (lib.generators.mkLuaInline "hl.dsp.exec_cmd(\"tsukimi\")")
+    #     {description = "A simple Emby/Jellyfin Client";}
+    #   ];
+    # }
     {
       _args = [
         "SUPER + CONTROL + P"

@@ -12,13 +12,6 @@
       inputs.enable = true;
     };
 
-    hyprland = {
-      enable = true;
-      colors.enable = true;
-      hyprpaper.enable = true;
-      image.enable = true;
-    };
-
     vscode.enable = false;
 
     zed.enable = false;

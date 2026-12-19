@@ -31,10 +31,6 @@
 
     ram.visualization = "gauge";
 
-    recorder.type = "noctalia/screen_recorder:recorder";
-
-    keybinds.type = "kenn/keybind-cheatsheet:keybinds";
-
     spacer_2.type = "spacer";
 
     spacer_3.type = "spacer";

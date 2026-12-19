@@ -1,15 +1,16 @@
 {
   inputs,
-  system,
+  pkgs,
   ...
 }: {
   programs.noctalia = {
     enable = true;
-    package = inputs.noctalia.packages.${system}.default;
+    package = pkgs.noctalia;
     checkConfig = true;
   };
 
   imports = [
+    inputs.noctalia.homeModules.default
     ./settings
   ];
 }

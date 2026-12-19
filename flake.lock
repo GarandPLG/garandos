@@ -372,6 +372,26 @@
         "type": "github"
       }
     },
+    "luciole": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797613079,
+        "narHash": "sha256-B+bsaX/qKH3eLsgyAGKbIa3b+fXIRZ5CWq56xcB9iqE=",
+        "owner": "noctalia-dev",
+        "repo": "luciole",
+        "rev": "9c8aa0ae7a7645de79ed00b41c69b125897adf28",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "luciole",
+        "type": "github"
+      }
+    },
     "naersk": {
       "inputs": {
         "fenix": [
@@ -464,6 +484,26 @@
         "type": "github"
       }
     },
+    "noctalia-greeter": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797361563,
+        "narHash": "sha256-5G18AdXEy27KcxxyF/WT4gqIaA3rk/4GdJ7NozaliTw=",
+        "owner": "noctalia-dev",
+        "repo": "noctalia-greeter",
+        "rev": "6d716f5026b3144a5e2feeaa246008e8e10dcaa1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "noctalia-greeter",
+        "type": "github"
+      }
+    },
     "nur": {
       "inputs": {
         "flake-parts": [
@@ -548,11 +588,14 @@
         "firefox-addons": "firefox-addons",
         "garandos-tui": "garandos-tui",
         "home-manager": "home-manager",
+        "luciole": "luciole",
         "nix-flatpak": "nix-flatpak",
         "nixpkgs": "nixpkgs",
         "noctalia": "noctalia",
+        "noctalia-greeter": "noctalia-greeter",
         "prismlauncher-cracked": "prismlauncher-cracked",
         "stylix": "stylix",
+        "umbriel": "umbriel",
         "vice": "vice"
       }
     },
@@ -706,6 +749,27 @@
         "type": "github"
       }
     },
+    "umbriel": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
+      },
+      "locked": {
+        "lastModified": 1797657526,
+        "narHash": "sha256-iwVl9jsUHIQ7RFp/deSTU2+AgXMnyVQxh1Neuwxr0Cs=",
+        "owner": "noctalia-dev",
+        "repo": "umbriel",
+        "rev": "34c6ef0820ada24ad8127f545ea5168ee01b6edc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "umbriel",
+        "type": "github"
+      }
+    },
     "vice": {
       "inputs": {
         "nixpkgs": [
@@ -756,6 +820,27 @@
       "original": {
         "owner": "ElementalWarrior",
         "repo": "wine-wintypes.dll-for-affinity",
+        "type": "github"
+      }
+    },
+    "xdg-desktop-portal-umbriel": {
+      "inputs": {
+        "nixpkgs": [
+          "umbriel",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797266746,
+        "narHash": "sha256-uHg+BCd2ENG/c21TrTZtZ2rXDxYc9OcgH5821XY2Emk=",
+        "owner": "noctalia-dev",
+        "repo": "xdg-desktop-portal-umbriel",
+        "rev": "32e9f220648a35e8571540cbb7e9a54debde71c6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "xdg-desktop-portal-umbriel",
         "type": "github"
       }
     }

@@ -24,11 +24,9 @@ _: {
       center = ["workspaces"];
       end = [
         "tray"
-        "keybinds"
         "notifications"
         "bluetooth"
         "battery"
-        "recorder"
         "volume"
         "network"
         "control-center"

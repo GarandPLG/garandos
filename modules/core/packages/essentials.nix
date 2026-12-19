@@ -9,7 +9,6 @@
     fortune
     yt-dlp
     pdfium
-    bitwarden-cli
     xdg-utils
     gcc
     vulkan-tools
@@ -46,13 +45,8 @@
     ffmpeg
     # Desktop environment
     networkmanagerapplet
-    tuigreet
     nwg-displays
     waypaper
-    uwsm
-    hyprpicker
-    hyprshot
-    cliphist
     # Development utilities
     pkg-config
     appimage-run
@@ -67,15 +61,12 @@
     matugen
     app2unit
     gpu-screen-recorder
-    # hyprland
+    # Wayland utilities
     awww
     grim
     slurp
     wl-clipboard
     swappy
     ydotool
-    hyprpolkitagent
-    # pyprland
-    pyprland
   ];
 }

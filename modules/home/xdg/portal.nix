@@ -1,26 +1,13 @@
-{
-  pkgs,
-  config,
-  ...
-}: {
+{pkgs, ...}: {
   xdg.portal = {
     enable = true;
+
     extraPortals = with pkgs; [
-      xdg-desktop-portal-hyprland
+      luciole
+      xdg-desktop-portal-umbriel
       xdg-desktop-portal-gtk
-      kdePackages.xdg-desktop-portal-kde
     ];
-    configPackages = [config.wayland.windowManager.hyprland.package];
-    config = {
-      common.default = "*";
-      hyprland = {
-        default = [
-          "hyprland"
-          "gtk"
-        ];
-        "org.freedesktop.impl.portal.FileChooser" = "kde";
-        "org.freedesktop.impl.portal.Print" = "kde";
-      };
-    };
+
+    configPackages = [pkgs.xdg-desktop-portal-umbriel];
   };
 }

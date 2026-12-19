@@ -13,7 +13,6 @@ _: {
     "codebook"
     "python-requirements"
     "one-dark-pro-monokai-darker"
-    "hyprlang"
     "json5"
     "html-jinja"
     "deputy"

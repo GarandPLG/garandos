@@ -155,6 +155,8 @@ sudo reboot
 
 # GarandOS installation
 
+GarandOS uses [Umbriel](https://docs.noctalia.dev/umbriel/) as its only desktop session, with Noctalia as the greeter and desktop shell. Desktop settings live in [modules/home/umbriel/settings](modules/home/umbriel/settings). Press `Mod+Shift+K` to see the keyboard shortcuts.
+
 ### 1. Install git
 ```nix
 nix-shell -p git
@@ -181,7 +183,7 @@ git add .
 - `username` - your username.
 - `profile` - graphics card profile, choose the one most suitable for your hardware.
 - `gitUsername` and `gitEmail` - required for proper git usage.
-- `extraMonitorSettings` - specify your monitor (cable, resolution, refresh rate. You can leave the other two options).
+- `monitorOutput` - primary display connector, e.g. `DP-1` or `eDP-1`. Run `umbriel outputs` in an Umbriel session to find its name. The default configuration selects the highest available refresh rate.
 - `keyboardLayout` and `consoleKeyMap` - keyboard layout (special characters ą,ę, etc.).
 - `location` - your location.
 - `stylixImage` - default system wallpaper, based on which the graphical theme (stylix) will be generated. You can browse them in the `wallpapers` folder.

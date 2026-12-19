@@ -7,14 +7,13 @@
   system,
   gitUsername,
   shell,
-  extraMonitorSettings,
   keyboardLayout,
   gitEmail,
   location,
   stylixImage,
+  monitorOutput,
   ...
 }: {
-  imports = [inputs.home-manager.nixosModules.home-manager];
   home-manager = {
     useUserPackages = true;
     useGlobalPkgs = false;
@@ -26,20 +25,19 @@
         host
         profile
         system
-        extraMonitorSettings
         shell
         keyboardLayout
         gitEmail
         gitUsername
         location
         stylixImage
+        monitorOutput
         ;
     };
     users.${username} = {
       imports = [
         ./../home
         ../../hosts/${host}/home-modules.nix
-        # inputs.noctalia.homeModules.default
       ];
       home = {
         username = "${username}";
@@ -53,6 +51,7 @@
       };
     };
   };
+
   users = {
     mutableUsers = true;
     users.${username} = {
@@ -82,5 +81,8 @@
       linger = true;
     };
   };
+
   nix.settings.allowed-users = ["${username}"];
+
+  imports = [inputs.home-manager.nixosModules.home-manager];
 }

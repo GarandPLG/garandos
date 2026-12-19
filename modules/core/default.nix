@@ -1,4 +1,4 @@
-{inputs, ...}: {
+_: {
   imports = [
     ./packages
     ./affinity.nix
@@ -12,8 +12,9 @@
     ./network.nix
     ./nfs.nix
     ./nh.nix
+    ./noctalia-greeter.nix
     ./printing.nix
-    ./greetd.nix
+    # ./greetd.nix
     ./security.nix
     ./services.nix
     ./steam.nix
@@ -30,7 +31,5 @@
     ./xdg.nix
     ./xserver.nix
     ./zram.nix
-    inputs.stylix.nixosModules.stylix
-    inputs.vice.nixosModules.default
   ];
 }

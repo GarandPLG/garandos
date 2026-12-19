@@ -1,18 +1,26 @@
 _: {
+  home.file = {
+    "Pictures/Wallpapers" = {
+      source = ../../wallpapers;
+      recursive = true;
+    };
+    ".face.icon".source = ./hyprland/face.jpg;
+    ".config/face.jpg".source = ./hyprland/face.jpg;
+  };
   imports = [
     ./bash
     ./chromium
     ./codex
     ./fastfetch
     ./fish
-    ./hyprland
     ./kitty
     ./librewolf
+    ./luciole
     ./noctalia
-    # ./noctalia-shell
     ./obsidian
     ./opencode
     ./scripts
+    ./umbriel
     ./vscodium
     ./xdg
     ./zed

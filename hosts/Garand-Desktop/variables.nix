@@ -19,16 +19,8 @@
   # Availabe options: "fish", "bash"
   shell = "fish";
 
-  # Hyprland monitors (Lua hl.monitor tables).
-  # Example: [{ output = "HDMI-A-1"; mode = "1920x1080@60"; position = "auto"; scale = 1; }]
-  extraMonitorSettings = [
-    {
-      output = "DP-1";
-      mode = "1920x1080@144";
-      position = "auto";
-      scale = 1;
-    }
-  ];
+  # Primary Umbriel output (see `umbriel outputs`).
+  monitorOutput = "DP-1";
 
   keyboardLayout = "pl";
   consoleKeyMap = "pl";

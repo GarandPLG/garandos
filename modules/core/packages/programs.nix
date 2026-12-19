@@ -1,10 +1,20 @@
-{shell, ...}: {
+{
+  pkgs,
+  shell,
+  ...
+}: {
   programs = {
     nano.enable = true;
 
-    hyprland = {
+    umbriel = {
       enable = true;
-      withUWSM = false;
+      package = pkgs.umbriel;
+      portalPackage = pkgs.xdg-desktop-portal-umbriel;
+    };
+
+    xwayland = {
+      enable = true;
+      package = pkgs.xwayland;
     };
 
     fish.enable =

@@ -76,6 +76,13 @@
       iconUrl = "https://ai.garandplg.com/static/favicon.png";
       iconSha = "sha256-Vpij45UT57YwTslsMJNzqzrw9w/nlCk0Yd45WpTeqmU=";
     }
+    {
+      name = "dockhand";
+      displayName = "Dockhand";
+      url = "https://dockhand.garandplg.com";
+      iconUrl = "https://dockhand.garandplg.com/logo-dark.webp";
+      iconSha = "sha256-82YiPAiO7pQLPK6F2hbedm3l7pRSJZso9p26FGRtcQQ=";
+    }
   ];
 in {
   options.xdgDesktopEntries = {

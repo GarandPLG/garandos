@@ -1,4 +1,5 @@
 {
+  inputs,
   pkgs,
   stylixImage,
   ...
@@ -52,4 +53,6 @@
       };
     };
   };
+
+  imports = [inputs.stylix.nixosModules.stylix];
 }

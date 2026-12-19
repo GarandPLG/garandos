@@ -59,7 +59,6 @@
     jezus = "systemctl reboot";
     ookla = "speedtest";
     ff = "fastfetch";
-    hypr-cli = "hyprctl clients";
 
     # Navigation aliases
     "~" = "cd ~";

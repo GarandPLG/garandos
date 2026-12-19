@@ -4,7 +4,6 @@ _: {
     ./binds.nix
     ./env.nix
     ./exec-once.nix
-    ./hypridle.nix
     ./hyprland.nix
     ./pyprland.nix
     ./windowrules.nix

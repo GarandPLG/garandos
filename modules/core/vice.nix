@@ -12,4 +12,6 @@
     package = inputs.vice.packages.${system}.default;
     autoStart = false;
   };
+
+  imports = [inputs.vice.nixosModules.default];
 }
