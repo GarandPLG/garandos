@@ -1,6 +1,10 @@
 {pkgs, ...}: {
   environment.systemPackages = with pkgs; [
-    mpv
+    cine
+    loupe
+    decibels
+    gedit
+    switcheroo
     pavucontrol
     playerctl
     cmatrix

@@ -1,18 +1,9 @@
 _: {
-  xdg = {
-    enable = true;
-    mime.enable = true;
-    mimeApps = {
-      enable = true;
-      defaultApplications = {
-        "inode/directory" = ["dev.noctalia.luciole.desktop"];
-      };
-    };
-    configFile."mimeapps.list".force = true;
-  };
+  xdg.enable = true;
 
   imports = [
     ./desktop-entries.nix
+    ./mime.nix
     ./portal.nix
   ];
 }

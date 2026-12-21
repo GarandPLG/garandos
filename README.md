@@ -227,6 +227,3 @@ sudo nixos-rebuild switch --flake .#your-system-hostname
 - `upd-bt` - rebuild system, but don't switch to it. Will be added to bootloader.
 - `upd-ts` - rebuild system and switch to it, but won't be added to bootloader.
 - `upd-bd` - only builds new configuration.
-
-## Winboat
-I highly recommend using [Ghost Spectre 11](https://tech-latest.com/ghost-spectre-windows-11/#Download_Ghost_Spectre_Windows_11_Superlite_Version) as windows ISO for **winboat**.

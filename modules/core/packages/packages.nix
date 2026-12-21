@@ -14,19 +14,14 @@
   packages = with pkgs; {
     eddieAirVPN = eddie;
     gnomeCalculator = gnome-calculator;
-    gedit = gedit;
     iotas = iotas;
-    # logseq = logseq;
     mattermost = mattermost-desktop;
     slack = slack;
     tutanota = tutanota-desktop;
     exercism = exercism;
-    jan = jan;
-    lazygit = lazygit;
     spaceCadetPinball = space-cadet-pinball;
     ttySolitaire = tty-solitaire;
     gimp = gimp;
-    eyeOfGnome = eog;
     kdenlive = pkgs.kdePackages.kdenlive.overrideAttrs (old: {
       qtWrapperArgs =
         (old.qtWrapperArgs or [])
@@ -44,42 +39,19 @@
           "/run/opengl-driver/lib"
         ];
     });
-    plex = [
-      (
-        plex-desktop.override {
-          extraEnv = {
-            QT_QPA_PLATFORM = "xcb";
-          };
-        }
-      )
-      plexamp
-    ];
     jellyfin = [
       tsukimi
       finamp
     ];
-    freetube = freetube;
-    lazydocker = lazydocker;
     distrobox = [
       distrobox
       pkgs.boxbuddy
     ];
-    winboat = [
-      winboat
-      freerdp
-    ];
     signal = signal-desktop;
-    pixieditor = pixieditor;
     bottles = bottles;
-    heroic = heroic;
-    adb = android-tools;
     teams = teams-for-linux;
-    ferdium = ferdium;
-    logisim-evolution = logisim-evolution;
     notify = notify-client;
-    boxes = gnome-boxes;
     kmines = kdePackages.kmines;
-    switcheroo = switcheroo;
     simpleScan = simple-scan.overrideAttrs (old: {
       postFixup =
         (old.postFixup or "")

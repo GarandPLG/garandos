@@ -54,25 +54,19 @@ _: {
     Container & Packaging
     */
     distrobox.enable = false; # Distrobox: containerized development environments
-    lazydocker.enable = false; # Lazydocker: simple TUI for Docker
     bottles.enable = false; # Bottles: Easy-to-use wineprefix manager
-    boxes.enable = false; # Gnome-Boxes: virtual machine manager
 
     /*
     Gaming
     */
     spaceCadetPinball.enable = true; # SpaceCadet Pinball: classic pinball game
     ttySolitaire.enable = true; # TTY Solitaire: terminal‑based solitaire game
-    heroic.enable = false; # Native GOG, Epic, and Amazon Games Launcher for Linux, Windows and Mac
     kmines.enable = true; # KMines: KMines is the classic Minesweeper game
 
     /*
     Development Tools
     */
     exercism.enable = false; # Exercism: coding practice platform
-    lazygit.enable = false; # Lazygit: simple TUI for Git
-    jan.enable = false; # Jan: AI chat UI
-    logisim-evolution.enable = false; # Logisim-Evolution: Digital logic designer and simulator
 
     /*
     Communication & Collaboration
@@ -82,7 +76,6 @@ _: {
     tutanota.enable = true; # Tutanota: secure email client
     signal.enable = true; # Signal: secure messaging app
     teams.enable = true; # Teams-for-linux: Unofficial Microsoft Teams client for Linux
-    ferdium.enable = false; # Ferdium: All your services in one place built by the community
     notify.enable = false; # notify-client: Ntfy client application to receive everyday's notifications
     appImages.fluxer.enable = false; # Fluxer: Discord alternative
 
@@ -90,18 +83,12 @@ _: {
     Productivity / Knowledge Management
     */
     iotas.enable = true; # Iotas: lightweight notes manager
-    # appImages.logseq.enable = false; # Logseq: knowledge base and outliner
 
     /*
     Media & Graphics
     */
-    eyeOfGnome.enable = true; # Eye of GNOME: image viewer
-    switcheroo.enable = false; # Switcheroo: file conversion tool
-    freetube.enable = false; # FreeTube: privacy‑friendly YouTube client
     gimp.enable = true; # GIMP: GNU Image Manipulation Program
     kdenlive.enable = true; # Kdenlive: video editing software
-    pixieditor.enable = false; # Pixieditor: Universal editor for all your 2D needs
-    plex.enable = false; # Plex: media player and server client
     jellyfin.enable = true; # Jellyfin: foss media player
     appImages.losslesscut.enable = true; # Losslesscut: Swiss army knife of lossless video/audio editing
 
@@ -110,9 +97,6 @@ _: {
     */
     eddieAirVPN.enable = true; # Eddie AirVPN: VPN client
     gnomeCalculator.enable = true; # gnomeCalculator: simple calculator
-    gedit.enable = true; # Gedit: GNOME text editor
-    winboat.enable = false; # Winboat: Windows remote desktop via RDP
-    adb.enable = false; # ADB: Android SDK platform tools
     simpleScan.enable = true; # simple-scan: Simple scanning utility
   };
 }

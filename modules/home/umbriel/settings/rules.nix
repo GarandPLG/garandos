@@ -70,20 +70,13 @@ in {
         }
         {
           match = {
-            app_id = "^com[.]heroicgameslauncher[.]hgl$";
-            title = "^(?!Heroic Games Launcher$).+$";
-          };
-          default_floating = true;
-        }
-        {
-          match = {
             app_id = "^[Ss]team$";
             title = "^(?![Ss]team$).+$";
           };
           default_floating = true;
         }
         {
-          match.app_id = "^(affinity[.]exe|dev[.]zed[.]Zed|mpv|com-cburch-logisim-Main)$";
+          match.app_id = "^(affinity[.]exe|dev[.]zed[.]Zed|io[.]github[.]diegopvlk[.]Cine|com-cburch-logisim-Main)$";
           match.is_dialog = false;
           default_floating = false;
         }
@@ -129,7 +122,6 @@ in {
       0.9
       0.8
       ++ translucent {app_id = "^([Dd]iscord|[Ww]ebCord|[Vv]esktop|[Ff]erdium|[Ss]ignal|[Ss]lack|[Tt]eams-for-linux)$";} 0.94 0.86
-      ++ translucent {app_id = "^([Ss]team|com[.]heroicgameslauncher[.]hgl|org[.]prismlauncher[.]PrismLauncher)$";} 0.85 0.75
       ++ translucent {title = "^[Ll]utris$";} 0.85 0.75
       ++ translucent {title = pip;} 0.95 0.75;
 
