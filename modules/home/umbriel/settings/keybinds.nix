@@ -1,10 +1,4 @@
-{
-  pkgs,
-  username,
-  ...
-}: let
-  desktopEntriesPath = "/home/${username}/.local/state/home-manager/gcroots/current-home/home-path/share/applications/";
-in {
+{pkgs, ...}: {
   programs.umbriel.settings.keybinds = {
     # Main
     "Mod+Return" = "spawn kitty";
@@ -15,12 +9,12 @@ in {
     "Mod+C" = "spawn kitty codex";
     "Mod+D" = "spawn vesktop";
     "Mod+E" = "spawn noctalia msg panel-toggle launcher '/emo '";
-    "Mod+G" = "spawn dex ${desktopEntriesPath}/chatgpt.desktop"; # switch to desktop app
+    "Mod+G" = "spawn app2unit chatgpt.desktop"; # switch to desktop app
     "Mod+H" = "spawn helium";
-    "Mod+J" = "spawn dex ${desktopEntriesPath}/jellyfinClient.desktop";
+    "Mod+J" = "spawn app2unit jellyfin.desktop";
     "Mod+K" = "spawn gnome-calculator";
-    "Mod+M" = "spawn dex ${desktopEntriesPath}/messenger.desktop";
-    "Mod+N" = "spawn dex ${desktopEntriesPath}/garandcloud.desktop";
+    "Mod+M" = "spawn app2unit messenger.desktop";
+    "Mod+N" = "spawn app2unit garandcloud.desktop";
     "Mod+P" = "spawn noctalia msg plugin oldirtty/color_picker:service all pick";
     "Mod+S" = "spawn steam";
     "Mod+T" = "spawn tutanota-desktop";
@@ -40,7 +34,7 @@ in {
       action = "cheatsheet-toggle";
       repeat = false;
     };
-    "Mod+Shift+M" = "spawn finamp";
+    "Mod+Shift+M" = "spawn sonora";
     "Mod+Shift+N" = "spawn ${pkgs.nextcloud-client}/bin/nextcloud";
     "Mod+Shift+P" = "spawn pavucontrol";
     "Mod+Shift+S" = "spawn noctalia msg screenshot-region";
@@ -51,12 +45,12 @@ in {
     "Mod+Alt+Return" = "spawn luciole";
 
     "Mod+Alt+C" = "spawn kdeconnect-app";
-    "Mod+Alt+D" = "spawn dex ${desktopEntriesPath}/dockhand.desktop";
+    "Mod+Alt+D" = "spawn app2unit dockhand.desktop";
     "Mod+Alt+E" = "spawn eddie-ui";
-    "Mod+Alt+G" = "spawn dex ${desktopEntriesPath}/glance.desktop";
+    "Mod+Alt+G" = "spawn app2unit glance.desktop";
     "Mod+Alt+K" = "spawn kdenlive";
-    "Mod+Alt+M" = "spawn dex ${desktopEntriesPath}/mastodon.desktop";
-    "Mod+Alt+O" = "spawn dex ${desktopEntriesPath}/openWebUI.desktop";
+    "Mod+Alt+M" = "spawn app2unit mastodon.desktop";
+    "Mod+Alt+O" = "spawn app2unit openWebUI.desktop";
     "Mod+Alt+S" = "spawn signal-desktop";
 
     # Ctrl

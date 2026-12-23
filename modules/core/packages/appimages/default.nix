@@ -12,10 +12,9 @@
   };
 
   appImagePackages = {
-    fluxer = pkgs.callPackage ./fluxer.nix {};
     helium = pkgs.callPackage ./helium.nix {};
     losslesscut = pkgs.callPackage ./losslesscut.nix {};
-    omniget = pkgs.callPackage ./omniget.nix {};
+    sonora = pkgs.callPackage ./sonora.nix {};
   };
 in {
   imports = builtins.attrValues (builtins.mapAttrs mkAppImagePackage appImagePackages);

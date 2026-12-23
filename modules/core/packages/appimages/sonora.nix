@@ -3,17 +3,17 @@
   appimageTools,
   fetchurl,
 }: let
-  pname = "omniget";
-  version = "0.7.2";
-  hash = "sha256-L1h7ViMLRSsGB0TmR5ZOjXqJCF1QsYU5c24OHHGPv+4=";
+  pname = "sonora";
+  version = "0.55.1";
+  hash = "sha256-oEe4G+ATzIPZqAd0cVTJTiIlauz01O1wyy4dCTDvE/s=";
 
   src = fetchurl {
-    url = "https://github.com/tonhowtf/${pname}/releases/download/v${version}/${pname}_${version}_amd64.AppImage";
+    url = "https://github.com/sonorahq/sonora/releases/download/v${version}/sonora-v${version}-x86_64.AppImage";
     sha256 = hash;
   };
   appimageContents = appimageTools.extract {inherit pname version src;};
 
-  iconSize = "256x256@2";
+  iconSize = "256x256";
 in
   appimageTools.wrapType2 {
     inherit pname version src;
@@ -28,9 +28,9 @@ in
     '';
 
     meta = with lib; {
-      description = "Download Udemy courses, YouTube, music, books, and 1,800+ sites in one app. No terminal.";
-      homepage = "https://github.com/tonhowtf/omniget";
-      license = licenses.gpl3;
+      description = "A native, familiar music streaming client";
+      homepage = "https://github.com/sonorahq/sonora";
+      license = licenses.agpl3Plus;
       platforms = ["x86_64-linux"];
       sourceProvenance = with lib.sourceTypes; [binaryNativeCode];
       maintainers = with lib.maintainers; [garand_plg];

@@ -14,9 +14,15 @@
   packages = with pkgs; {
     eddieAirVPN = eddie;
     gnomeCalculator = gnome-calculator;
-    iotas = iotas;
+    iotas = [
+      iotas
+      hunspell
+      hunspellDicts.pl_PL
+      hunspellDicts.en_US
+    ];
     mattermost = mattermost-desktop;
     slack = slack;
+    fluxer = fluxer-bin;
     tutanota = tutanota-desktop;
     exercism = exercism;
     spaceCadetPinball = space-cadet-pinball;
@@ -39,10 +45,6 @@
           "/run/opengl-driver/lib"
         ];
     });
-    jellyfin = [
-      tsukimi
-      finamp
-    ];
     distrobox = [
       distrobox
       pkgs.boxbuddy
@@ -60,6 +62,14 @@
             --prefix LD_LIBRARY_PATH : "/etc/sane-libs"
         '';
     });
+    cmatrix = cmatrix;
+    fc = [
+      fortune
+      cowsay
+    ];
+    sl = sl;
+    tasktimer = tasktimer;
+    yt-dlp = yt-dlp;
   };
 in {
   imports = builtins.attrValues (builtins.mapAttrs mkPackage packages);

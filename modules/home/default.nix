@@ -52,7 +52,6 @@ _: {
     ./ssh.nix
     ./starship.nix
     ./stylix.nix
-    ./swappy.nix
     ./tealdeer.nix
     ./vesktop.nix
     ./virtmanager.nix

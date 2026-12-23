@@ -7,16 +7,8 @@
     switcheroo
     pavucontrol
     playerctl
-    cmatrix
-    cowsay
-    sl
-    fortune
-    yt-dlp
-    pdfium
-    xdg-utils
     gcc
     vulkan-tools
-    xauth
     # File management
     trash-cli
     file-roller
@@ -30,11 +22,8 @@
     pciutils
     usbutils
     mesa-demos
-    nix-output-monitor
     nvd
-    onefetch
     # Disk utilities
-    duf
     dysk
     ncdu
     smartmontools
@@ -45,32 +34,18 @@
     ookla-speedtest
     brightnessctl
     killall
-    dex
     ffmpeg
     # Desktop environment
     networkmanagerapplet
-    nwg-displays
-    waypaper
     # Development utilities
     pkg-config
     appimage-run
     libnotify
     v4l-utils
-    tasktimer
-    # Language dicts for Iotas
-    hunspell
-    hunspellDicts.pl_PL
-    hunspellDicts.en_US
-    # Noctalia Shell Dependencies
-    matugen
     app2unit
-    gpu-screen-recorder
     # Wayland utilities
-    awww
     grim
     slurp
     wl-clipboard
-    swappy
-    ydotool
   ];
 }

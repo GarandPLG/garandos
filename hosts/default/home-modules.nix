@@ -77,7 +77,7 @@ _: {
       chatgpt.enable = false; # ChatGPT: a large language model
       claude.enable = false; # Claude: a large language model
       glance.enable = false; # Glance: my home server dashboard
-      jellyfinClient.enable = false; # Jellyfin: My Jellyfin
+      jellyfin.enable = false; # Jellyfin: My Jellyfin
       openWebUI.enable = false; # Open WebUI: Comprehensive suite for LLMs with a user-friendly WebUI
       dockhand.enable = false; # Dockhand: Docker admin dashboard
     };

@@ -77,20 +77,22 @@ _: {
     signal.enable = true; # Signal: secure messaging app
     teams.enable = true; # Teams-for-linux: Unofficial Microsoft Teams client for Linux
     notify.enable = false; # notify-client: Ntfy client application to receive everyday's notifications
-    appImages.fluxer.enable = false; # Fluxer: Discord alternative
+    fluxer.enable = false; # Fluxer: Discord alternative
 
     /*
     Productivity / Knowledge Management
     */
     iotas.enable = true; # Iotas: lightweight notes manager
+    tasktimer.enable = true; # Tasktimer: ...
 
     /*
     Media & Graphics
     */
     gimp.enable = true; # GIMP: GNU Image Manipulation Program
     kdenlive.enable = false; # Kdenlive: video editing software
-    jellyfin.enable = true; # Jellyfin: foss media player
     appImages.losslesscut.enable = false; # Losslesscut: Swiss army knife of lossless video/audio editing
+    yt-dlp.enable = true; # yt-dlp: ...
+    appImages.sonora.enable = true; # Sonora: A native, familiar music streaming client
 
     /*
     Utilities / Misc
@@ -98,5 +100,12 @@ _: {
     eddieAirVPN.enable = true; # Eddie AirVPN: VPN client
     gnomeCalculator.enable = true; # gnomeCalculator: simple calculator
     simpleScan.enable = true; # simple-scan: Simple scanning utility
+
+    /*
+    Terminal Fun
+    */
+    cmatrix.enable = true; # Cmatrix: ...
+    fc.enable = true; # Fortune + Cowsay: ...
+    sl.enable = true; # sl: ...
   };
 }
