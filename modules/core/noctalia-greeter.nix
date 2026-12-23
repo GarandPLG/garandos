@@ -17,12 +17,13 @@ in {
 
       settings = {
         session.default = "Umbriel";
+        user.default = username;
 
         appearance = {
           hide_logo = true;
           corner_radius_scale = 2.0;
           font_family = "FiraCode Nerd Font Propo";
-          scheme = "Stylix";
+          scheme = "Synced";
           theme_mode = "dark";
 
           palette = {

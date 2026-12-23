@@ -14,5 +14,9 @@
       powerOnBoot = false;
     };
   };
+  services.keyd = {
+    enable = true;
+    keyboards.default.settings.main.capslock = "f19";
+  };
   local.hardware-clock.enable = false;
 }
